@@ -1,0 +1,106 @@
+body {
+    font-family:  sans-serif;
+    background: #f5f6f7;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+    border-radius: 24px;
+    position: relative;
+    width: 320px;
+    background: #eef1f0;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.4s ease;
+
+}
+
+.card:hover {
+    background: white;
+    transform: translateY(-8px);
+
+}
+
+.card-content {
+    z-index: 2;
+}
+
+
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #0f5c57;
+}
+
+.card-title h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+
+.content {
+    margin-top: 15px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.hover-features {
+    margin-top: 20px;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.card:hover .hover-features {
+    opacity: 1;
+    max-height: 400px;
+}
+
+
+.hover-features ul {
+    padding-left: 18px;
+    margin-bottom: 15px;
+}
+
+.hover-features li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+
+.hover-features button {
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    background: #ff8c6b;
+    cursor: pointer;
+}
+
+.hover-features button:hover {
+    background: #ff744d;
+}
+
+
+.card-image {
+    width: 100%;
+    margin-top: 10px;
+    transition: all 0.4s ease;
+}
+
+.card:hover .card-image {
+    opacity: 0.5;
+    transform: translateY(10px);
+}
